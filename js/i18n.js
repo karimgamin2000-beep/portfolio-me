@@ -95,6 +95,9 @@ const I18N = {
     email_copied: "Email copied!",
     modal_close: "Close",
     modal_open: "Open link",
+    floating_agent_cta: "Ask AI about my projects",
+    projects_agent_prompt: "Have a question about my projects or background? Ask my Forkfolio AI agent directly.",
+    projects_agent_cta: "Ask AI agent →",
   },
   fr: {
     page_title: "KONATE ABDOUL KARIM — Computer Science & Spécialiste IA",
@@ -192,5 +195,8 @@ const I18N = {
     email_copied: "E-mail copié !",
     modal_close: "Fermer",
     modal_open: "Ouvrir le lien",
+    floating_agent_cta: "Questions ? Parler à mon agent",
+    projects_agent_prompt: "Une question sur mes projets ou mon parcours ? Posez-la directement à mon agent IA Forkfolio.",
+    projects_agent_cta: "Parler à l'agent →",
   },
 };

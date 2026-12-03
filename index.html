@@ -435,6 +435,21 @@
           </div>
         </article>
       </div>
+
+      <div class="mt-6 rounded-xl border theme-border theme-surface px-4 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p data-i18n="projects_agent_prompt" class="text-xs sm:text-sm theme-muted">
+          Have a question about my projects or background? Ask my Forkfolio AI agent directly.
+        </p>
+        <a
+          href="https://karimgamin2000-beep.forkfolio.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="projects_agent_cta"
+          class="inline-flex items-center justify-center shrink-0 px-3.5 py-2 rounded-lg text-xs font-semibold theme-pill-cta hover:opacity-90 transition-opacity"
+        >
+          Ask AI agent →
+        </a>
+      </div>
     </section>
 
     <!-- Section #cv et Section #contact -->
@@ -586,12 +601,30 @@
     </div>
   </div>
 
-  <!-- Bouton Retour en haut -->
-  <button id="btn-haut" type="button" aria-label="Back to top" class="hidden fixed bottom-5 right-5 z-40 w-10 h-10 rounded-full border theme-surface shadow-lg cursor-pointer flex items-center justify-center">
-    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
-    </svg>
-  </button>
+  <!-- Actions flottantes (Agent IA Forkfolio + Retour en haut) -->
+  <div class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5">
+    <a
+      href="https://karimgamin2000-beep.forkfolio.dev/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-full border theme-border theme-surface shadow-lg text-xs font-semibold hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400"
+    >
+      <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="6" cy="5" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="12" cy="5" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="18" cy="5" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="12" cy="19" r="1.6" fill="currentColor" stroke="none"/>
+        <path d="M12 6.6v10.8M6 6.6v4.4a6 6 0 0 0 12 0V6.6"/>
+      </svg>
+      <span data-i18n="floating_agent_cta">Ask AI about my projects</span>
+    </a>
+
+    <button id="btn-haut" type="button" aria-label="Back to top" class="hidden w-10 h-10 rounded-full border theme-surface shadow-lg cursor-pointer flex items-center justify-center">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
+      </svg>
+    </button>
+  </div>
 
   <!-- Footer -->
   <footer class="border-t theme-border theme-muted py-8">
@@ -607,7 +640,7 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=4"></script>
+  <script src="js/i18n.js?v=5"></script>
   <script src="js/cv-download.js?v=4"></script>
   <script src="js/app.js?v=4"></script>
 </body>
