@@ -1,6 +1,6 @@
 const I18N = {
   en: {
-    page_title: "KONATE ABDOUL KARIM — Computer Science & AI Specialist",
+    page_title: "KONATE ABDOUL KARIM — Portfolio",
     nav_home: "Home",
     nav_projects: "Projects",
     nav_cv: "Background",
@@ -100,7 +100,7 @@ const I18N = {
     projects_agent_cta: "Ask AI agent →",
   },
   fr: {
-    page_title: "KONATE ABDOUL KARIM — Computer Science & Spécialiste IA",
+    page_title: "KONATE ABDOUL KARIM — Portfolio",
     nav_home: "Accueil",
     nav_projects: "Projets",
     nav_cv: "Parcours",
