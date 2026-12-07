@@ -62,23 +62,6 @@ portfolio-me/
 
 ---
 
-## Lancer en local
-
-Aucune étape de build n'est requise :
-
-```bash
-git clone https://github.com/karimgamin2000-beep/portfolio-me.git
-cd portfolio-me
-```
-
-Ouvrir `index.html` dans un navigateur ou démarrer un serveur local :
-
-```bash
-python -m http.server 8000
-```
-
----
-
 ## Contact
 
 - **E-mail** : karimgamin2000@gmail.com
