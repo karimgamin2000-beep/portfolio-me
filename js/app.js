@@ -1,6 +1,38 @@
 $(document).ready(function () {
   let currentLang = localStorage.getItem("lang") || "en";
   let visibleProjectCount = $(".projet").length;
+  let blogPostsCache = null;
+
+  const BLOG_FALLBACK = {
+    en: {
+      title: "Stop Using Obsidian and Build Your AI Brain System (Step-by-Step Guide)",
+      description: "Why app-locked note tools break down when multiple AI agents work together—and how to build a portable, Git-synced Second Brain using Melvynx's Kit Cerveau IA.",
+      pubDate: "2026-12-14",
+      readingTime: 4,
+      category: "tools",
+      url: "https://karimgamin2000-beep.github.io/posts/stop-obsidian-build-ai-brain-system/",
+    },
+    fr: {
+      title: "Arrête Obsidian et construis ton système Cerveau IA (Guide complet)",
+      description: "Pourquoi les outils de notes fermés cassent dès que tu ajoutes plusieurs agents IA — et comment bâtir un Second Cerveau portable sur Git avec les skills de Melvynx (kit-cerveau-ia).",
+      pubDate: "2026-12-14",
+      readingTime: 4,
+      category: "tools",
+      url: "https://karimgamin2000-beep.github.io/posts/arrete-obsidian-construis-systeme-cerveau-ia/",
+    },
+  };
+
+  function renderLatestBlogPost(lang) {
+    const list = Array.isArray(blogPostsCache) ? blogPostsCache : [];
+    const post = list.find((p) => p.lang === lang) || BLOG_FALLBACK[lang] || BLOG_FALLBACK.en;
+    const dateStr = (post.pubDate || "").split("T")[0];
+    $("#blog-latest-card").attr("href", post.url);
+    $("#blog-latest-title").text(post.title);
+    $("#blog-latest-desc").text(post.description);
+    $("#blog-latest-date").text(dateStr);
+    $("#blog-latest-read").text(t("blog_min_read").replace("{n}", String(post.readingTime || 4)));
+    $("#blog-latest-cat").text(post.category || "ai");
+  }
 
   function t(key) {
     return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
@@ -29,10 +61,26 @@ $(document).ready(function () {
     });
 
     updateProjectCounter();
+    renderLatestBlogPost(currentLang);
   }
 
   // Initialisation de la langue (EN par défaut)
   applyLanguage(currentLang);
+
+  // Chargement dynamique du dernier article du blog (dans la langue active)
+  fetch("https://karimgamin2000-beep.github.io/posts.json")
+    .then(function (res) {
+      return res.ok ? res.json() : null;
+    })
+    .then(function (posts) {
+      if (Array.isArray(posts) && posts.length > 0) {
+        blogPostsCache = posts;
+        renderLatestBlogPost(currentLang);
+      }
+    })
+    .catch(function () {
+      // Garde le fallback statique en cas de prévisualisation hors ligne
+    });
 
   // Sélecteur de langue dropdown (display explicite pour compatibilité garantie)
   $("#lang-toggle").on("click", function (e) {

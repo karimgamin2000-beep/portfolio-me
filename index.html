@@ -121,6 +121,7 @@
           <a href="#accueil" data-i18n="nav_home" class="nav-link px-3 py-1.5 rounded-lg hover:text-[var(--text)] transition-colors">Home</a>
           <a href="#projets" data-i18n="nav_projects" class="nav-link px-3 py-1.5 rounded-lg hover:text-[var(--text)] transition-colors">Projects</a>
           <a href="#cv" data-i18n="nav_cv" class="nav-link px-3 py-1.5 rounded-lg hover:text-[var(--text)] transition-colors">Background</a>
+          <a href="https://karimgamin2000-beep.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="nav_blog" class="px-3 py-1.5 rounded-lg hover:text-[var(--text)] transition-colors">Blog</a>
           <a href="#contact" data-i18n="nav_contact" class="nav-link px-3 py-1.5 rounded-lg hover:text-[var(--text)] transition-colors">Contact</a>
         </nav>
 
@@ -520,6 +521,47 @@
         </div>
       </section>
 
+      <!-- Section #blog (Dernier article dynamique dans la langue active) -->
+      <section id="blog" class="rounded-xl border theme-card">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+          <h2 data-i18n="blog_title" class="text-2xl font-bold">Latest from the blog</h2>
+          <a
+            href="https://karimgamin2000-beep.github.io/posts/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="blog_view_all"
+            class="font-mono-code text-xs theme-muted hover:text-[var(--text)] transition-colors"
+          >
+            All articles →
+          </a>
+        </div>
+
+        <a
+          id="blog-latest-card"
+          href="https://karimgamin2000-beep.github.io/posts/stop-obsidian-build-ai-brain-system/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group block rounded-xl border theme-border p-4 sm:p-5 transition-colors hover:bg-[var(--surface-hover)]"
+        >
+          <div class="flex flex-wrap items-center gap-2 font-mono-code text-xs theme-muted mb-2">
+            <time id="blog-latest-date">2026-12-14</time>
+            <span aria-hidden="true">&middot;</span>
+            <span id="blog-latest-read">4 min read</span>
+            <span aria-hidden="true">&middot;</span>
+            <span id="blog-latest-cat" class="uppercase">tools</span>
+          </div>
+          <h3 id="blog-latest-title" class="text-lg font-semibold group-hover:underline underline-offset-4">
+            Stop Using Obsidian and Build Your AI Brain System (Step-by-Step Guide)
+          </h3>
+          <p id="blog-latest-desc" class="mt-2 text-sm theme-muted leading-relaxed">
+            Why app-locked note tools break down when multiple AI agents work together—and how to build a portable, Git-synced Second Brain using Melvynx's Kit Cerveau IA.
+          </p>
+          <span data-i18n="blog_read_more" class="inline-block mt-3 text-xs font-semibold">
+            Read article →
+          </span>
+        </a>
+      </section>
+
       <!-- Section #contact -->
       <section id="contact" class="rounded-xl border theme-card">
         <h2 data-i18n="contact_title" class="text-2xl font-bold mb-1">Contact me</h2>
@@ -645,6 +687,7 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
       <p>&copy; 2026 KONATE ABDOUL KARIM</p>
       <div class="flex items-center gap-5">
+        <a href="https://karimgamin2000-beep.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="nav_blog" class="hover:text-[var(--text)] transition-colors">Blog</a>
         <a href="https://github.com/karimgamin2000-beep" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--text)] transition-colors">GitHub</a>
         <a href="https://www.linkedin.com/in/abdoul-karim-konate-15635b3b0" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--text)] transition-colors">LinkedIn</a>
         <a href="https://karimgamin2000-beep.forkfolio.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--text)] transition-colors">Forkfolio</a>
@@ -654,8 +697,8 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=5"></script>
+  <script src="js/i18n.js?v=6"></script>
   <script src="js/cv-download.js?v=4"></script>
-  <script src="js/app.js?v=4"></script>
+  <script src="js/app.js?v=5"></script>
 </body>
 </html>
