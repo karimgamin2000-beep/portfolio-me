@@ -43,13 +43,13 @@ const I18N = {
     p1_stack: "HTML5 · CSS3 · Vanilla JS",
     p1_details:
       "Ubuntu-inspired mini operating system running entirely in the browser with zero installation or server: draggable window manager, 7 apps, full lwsh terminal (ls, cd, grep, tree, pipes |, redirections >, history, Tab autocomplete), and persistent localStorage VFS.",
-    p2_badge: "Python / SQLite",
-    p2_title: "BiblioIIT: Console Library",
+    p2_badge: "Book / AI Agents",
+    p2_title: "Le Cerveau et les Mains — Book & Companion Repo",
     p2_desc:
-      "Modular Python console application with SQLite persistence, loan management, returns, and overdue detection.",
-    p2_stack: "Python 3 · SQLite · unittest",
+      "Technical ebook (EN + FR, 115 p.) on building production AI agents, paired with a public companion GitHub repository (glossary, AGENTS.md, checklist).",
+    p2_stack: "AI Agents · Python · Mermaid · 2027 Edition",
     p2_details:
-      "Modular console application split into 5 modules (regles.py, modeles.py, depot_sqlite.py, service.py, console.py) with loan management, returns, automatic overdue calculation, and 8 unit tests.",
+      '"The Brain and the Hands — Building Production AI Agents" (2027 Edition, bilingual FR 119 p. + EN 115 p., 45 Mermaid diagrams, Appendices A–G) with a public companion GitHub repository: 57-term glossary, AGENTS.md, and 6-pillar checklist (lecerveauetlesmains.vercel.app).',
     p3_badge: "HTML5 / CSS3",
     p3_title: "Robbie Lens — Photography Portfolio",
     p3_desc:
@@ -57,13 +57,13 @@ const I18N = {
     p3_stack: "HTML5 · CSS3 · Vanilla JS",
     p3_details:
       "Static showcase website for photographer Robbie Lens (OpenClassrooms HTML5 & CSS3 final project, 100% validated): responsive layout, gallery, pricing table, and client-side contact form.",
-    p4_badge: "HTML5 / Tailwind / jQuery",
-    p4_title: "My One-Page AI Engineer & Developer Portfolio",
+    p4_badge: "Python / Agent Harness",
+    p4_title: "MonoShell-harness — Minimalist Agent Harness",
     p4_desc:
-      "Minimalist interface (light/dark mode, EN/FR) with jQuery filtering, detail modal, and downloadable PDF CV.",
-    p4_stack: "HTML5 · Tailwind · jQuery",
+      "Minimalist, autonomous single-tool coding agent harness (monoshell), secured by typed ShellPlan and ParseGapGuard with zero shell=True.",
+    p4_stack: "Python 3.10+ · Rich · ShellPlan · Zero-SDK HTTP",
     p4_details:
-      "Mobile-first one-page showcase (readable from 360px with zero horizontal scroll), featuring light/dark mode, EN/FR switcher, dynamic project filtering, jQuery detail modal, and downloadable PDF CV.",
+      "MonoShell-harness (monoshell / msh): autonomous coding-agent loop inspired by FreeHand, native on Windows/macOS/Linux, featuring a single typed tool (ShellPlanExecutor + CapabilityPolicy + ParseGapGuard, shell=False), zero-SDK stdlib HTTP adapters (OpenAI, Gemini, Anthropic, Ollama, Groq, OpenRouter), and persistent sessions with /rewind.",
     cv_title: "Background & Stack",
     cv_sub: "Computer Science, AI Engineering & Web",
     cv_view: "View CV",
@@ -148,13 +148,13 @@ const I18N = {
     p1_stack: "HTML5 · CSS3 · Vanilla JS",
     p1_details:
       "Mini système d'exploitation inspiré d'Ubuntu fonctionnant entièrement dans le navigateur sans installation ni serveur : gestionnaire de fenêtres déplaçables, 7 applications, terminal lwsh complet (ls, cd, grep, tree, pipes |, redirections >, historique, autocomplétion Tab) et système de fichiers virtuel persistant.",
-    p2_badge: "Python / SQLite",
-    p2_title: "BiblioIIT : Bibliothèque console",
+    p2_badge: "Livre / Agents IA",
+    p2_title: "Le Cerveau et les Mains — Livre & Dépôt Compagnon",
     p2_desc:
-      "Application console modulaire en Python avec persistance SQLite, gestion des emprunts, retours et détection des retards.",
-    p2_stack: "Python 3 · SQLite · unittest",
+      "Ebook technique (FR + EN, 119 p.) sur la conception d'agents IA en production, accompagné d'un dépôt GitHub compagnon public (glossaire, AGENTS.md, checklist).",
+    p2_stack: "Agents IA · Python · Mermaid · Édition 2027",
     p2_details:
-      "Application console modulaire découpée en 5 modules (regles.py, modeles.py, depot_sqlite.py, service.py, console.py) avec gestion des emprunts, retours, calcul automatique des retards et 8 tests unitaires.",
+      "« Le Cerveau et les Mains — Concevoir des agents IA en production » (Édition 2027, pack bilingue FR 119 p. + EN 115 p., 45 schémas Mermaid, Annexes A–G) et son dépôt GitHub compagnon public : glossaire de 57 notions, AGENTS.md et checklist 6 piliers (lecerveauetlesmains.vercel.app).",
     p3_badge: "HTML5 / CSS3",
     p3_title: "Robbie Lens — Portfolio Photographie",
     p3_desc:
@@ -162,13 +162,13 @@ const I18N = {
     p3_stack: "HTML5 · CSS3 · Vanilla JS",
     p3_details:
       "Site vitrine statique de la photographe Robbie Lens (projet final du cours OpenClassrooms « Créez votre site web avec HTML5 et CSS3 », validé à 100 %) : mise en page responsive, galerie, grille tarifaire et formulaire de contact côté client.",
-    p4_badge: "HTML5 / Tailwind / jQuery",
-    p4_title: "Mon Portfolio Monopage d'Ingénieur-Développeur en IA",
+    p4_badge: "Python / Agent Harness",
+    p4_title: "MonoShell-harness — Harness d'agent minimaliste",
     p4_desc:
-      "Interface minimaliste (mode clair/sombre, EN/FR) avec filtrage jQuery, modale de détails et CV téléchargeable.",
-    p4_stack: "HTML5 · Tailwind · jQuery",
+      "Harness minimaliste et autonome pour agent de code à outil unique typé (monoshell), sécurisé par ShellPlan et ParseGapGuard sans shell=True.",
+    p4_stack: "Python 3.10+ · Rich · ShellPlan · Zero-SDK HTTP",
     p4_details:
-      "Site vitrine monopage conçu en approche mobile-first (lisible dès 360 px sans défilement horizontal), avec thème clair/sombre, sélecteur EN/FR, filtrage dynamique des projets, modale interactive en jQuery et CV PDF téléchargeable.",
+      "MonoShell-harness (monoshell / msh) : boucle d'agent autonome inspirée de FreeHand, native Windows/macOS/Linux, avec un seul outil typé (ShellPlanExecutor + CapabilityPolicy + ParseGapGuard, shell=False), adaptateurs HTTP stdlib sans SDK (OpenAI, Gemini, Anthropic, Ollama, Groq, OpenRouter) et mémoire/sessions avec /rewind.",
     cv_title: "Parcours & Stack",
     cv_sub: "Computer Science, Ingénierie IA & Web",
     cv_view: "Voir le CV",
