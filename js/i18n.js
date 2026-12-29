@@ -29,13 +29,13 @@ const I18N = {
     btn_live_demo: "Live demo →",
     btn_github_code: "GitHub Code →",
     btn_website: "Website →",
-    p5_badge: "Founder / AI Software Studio",
-    p5_title: "Software Factory — Founder",
+    p5_badge: "Founder / CEO",
+    p5_title: "Founder & CEO Software Factory",
     p5_desc:
-      "Founder of Software Factory: building AI-powered software, automation systems, and modern web products.",
+      "Software Factory is the AI-native engineering factory™, powering AI innovations.",
     p5_stack: "AI Systems · Web · Automation",
     p5_details:
-      "Founder of Software Factory (a-software-factory.vercel.app): designing and shipping AI-powered software, intelligent workflows, and custom web applications.",
+      "Founder & CEO of Software Factory (softwarefactory-ai.com): the AI-native engineering factory™ powering AI innovations, intelligent workflows, and custom web products.",
     p1_badge: "Vanilla JS / Web OS",
     p1_title: "Web-Linux: OS in the browser",
     p1_desc:
@@ -134,13 +134,13 @@ const I18N = {
     btn_live_demo: "Démo live →",
     btn_github_code: "Code GitHub →",
     btn_website: "Site web →",
-    p5_badge: "Fondateur / Studio IA",
-    p5_title: "Software Factory — Fondateur",
+    p5_badge: "Fondateur / CEO",
+    p5_title: "Fondateur & CEO Software Factory",
     p5_desc:
-      "Fondateur de Software Factory : conception de logiciels propulsés par l'IA, systèmes d'automatisation et produits web.",
+      "Software Factory est l’usine d’ingénierie native de l’IA™, au service des innovations en IA.",
     p5_stack: "Systèmes IA · Web · Automatisation",
     p5_details:
-      "Fondateur de Software Factory (a-software-factory.vercel.app) : conception et déploiement de logiciels IA, workflows intelligents et applications web sur mesure.",
+      "Fondateur & CEO de Software Factory (softwarefactory-ai.com) : l’usine d’ingénierie native de l’IA™, au service des innovations en IA, workflows intelligents et produits web sur mesure.",
     p1_badge: "Vanilla JS / OS Web",
     p1_title: "Web-Linux : OS dans le navigateur",
     p1_desc:
